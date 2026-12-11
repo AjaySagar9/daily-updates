@@ -6,6 +6,7 @@
 
 ## 📅 Daily Updates
 
+- [December 11, 2026](2026-12-11.md) — Continuing the OOh website and setting up office-hours tracking
 - [December 10, 2026](2026-12-10.md) — Starting my learning journey at Efox Technologies
 - [December 9, 2026](2026-12-09.md) — My first day at Efox Technologies
 
